@@ -1,0 +1,32 @@
+.prime-box {
+  width: 400px;
+  margin: 80px auto;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ccc;
+  text-align: center;
+  background: #ffffff;
+}
+
+.prime-box input {
+  padding: 8px;
+  width: 70%;
+  margin-right: 10px;
+}
+
+.prime-box button {
+  padding: 8px 15px;
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.prime-box button:hover {
+  background-color: #0d47a1;
+}
+
+.result {
+  margin-top: 15px;
+  font-weight: bold;
+}
